@@ -476,7 +476,7 @@ public class FakeWorld extends WorldClient {
     }
 
     @Override
-    public int isBlockIndirectlyGettingPowered(BlockPos pos) {
+    public int getRedstonePowerFromNeighbors(BlockPos pos) {
         return 0;
     }
 
@@ -636,7 +636,7 @@ public class FakeWorld extends WorldClient {
     }
 
     @Override
-    public Chunk getChunkFromChunkCoords(int par1, int par2) {
+    public Chunk getChunk(int par1, int par2) {
         return null;
     }
 

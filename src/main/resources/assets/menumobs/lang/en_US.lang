@@ -8,3 +8,5 @@ superbas11.configgui.fixedMob=Fixed entities
 superbas11.configgui.fixedMob.tooltip=List of entities which will be shown on the main menu.
 superbas11.configgui.allowDebugOutput=Allow debug output
 superbas11.configgui.allowDebugOutput.tooltip=
+superbas11.configgui.showMenuButtons=Show main menu buttons
+superbas11.configgui.showMenuButtons.tooltip=Draw the blacklist and next-mob buttons in the top-left corner of the main menu

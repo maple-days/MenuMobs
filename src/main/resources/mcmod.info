@@ -1,24 +1,12 @@
-{
-  "modListVersion": 2,
-  "modList": [
-    {
-      "modid": "menumobs",
-      "name": "Menu Mobs",
-      "description": "Gimmick mod for Minecraft that renders the current player and a random mob on the in-game menus. Credits: bspkrs.",
-      "version": "${mod_version}",
-      "mcversion": "${minecraft_version}",
-      "url": "https://minecraft.curseforge.com/projects/menumobs",
-      "authorList": [
-        "superbas11"
-      ],
-      "credits": "Original code came from bspkrsCore made by bspkrs for Minecraft 1.7.10",
-      "logoFile": "",
-      "screenshots": [],
-      "parent": "",
-      "requiredMods": [],
-      "dependencies": [],
-      "dependants": [],
-      "useDependencyInformation": "true"
-    }
-  ]
-}
+[{
+	"modid": "${mod_id}",
+	"name": "${mod_name}",
+	"version": "${mod_version}",
+	"mcversion": "1.12.2",
+	"dependencies": [],
+	"description": "${mod_description}",
+	"authorList": ["${mod_authors}"],
+	"credits": "${mod_credits}",
+	"url": "${mod_url}",
+	"logoFile": ""
+}]

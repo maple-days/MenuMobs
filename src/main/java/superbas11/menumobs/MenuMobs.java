@@ -1,5 +1,7 @@
 package superbas11.menumobs;
 
+import com.mfn233.menumobs.Tags;
+
 import net.minecraftforge.client.event.GuiOpenEvent;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.common.config.Configuration;
@@ -25,8 +27,7 @@ import static net.minecraftforge.common.config.Property.Type.STRING;
 @Mod(
         modid = Reference.MODID,
         name = Reference.NAME,
-        version = "@MOD_VERSION@",
-        useMetadata = true,
+        version = Tags.VERSION,
         clientSideOnly = true,
         acceptableRemoteVersions = "*",
         guiFactory = Reference.GUI_FACTORY,
@@ -38,6 +39,7 @@ public class MenuMobs {
 
     public MainMenuRenderTicker mainMenuTicker;
     public boolean showOnlyPlayerModels;
+    public boolean showMenuButtons;
     public double mobSoundVolume;
     public String[] fixedMob;
     public Property blacklist;
@@ -63,6 +65,9 @@ public class MenuMobs {
         orderedKeys.add(ConfigElements.SHOW_MAIN_MENU_MOBS.key());
         showOnlyPlayerModels = Reference.config.getBoolean(ConfigElements.SHOW_ONLY_PLAYER_MODELS.key(), ctgyGen, false, ConfigElements.SHOW_ONLY_PLAYER_MODELS.desc(), ConfigElements.SHOW_ONLY_PLAYER_MODELS.languageKey());
         orderedKeys.add(ConfigElements.SHOW_ONLY_PLAYER_MODELS.key());
+        showMenuButtons = Reference.config.getBoolean(ConfigElements.SHOW_MENU_BUTTONS.key(), ctgyGen, false,
+                ConfigElements.SHOW_MENU_BUTTONS.desc(), ConfigElements.SHOW_MENU_BUTTONS.languageKey());
+        orderedKeys.add(ConfigElements.SHOW_MENU_BUTTONS.key());
         mobSoundVolume = Reference.config.get(ctgyGen, ConfigElements.MOB_SOUNDS_VOLUME.key(), 0.5f, ConfigElements.MOB_SOUNDS_VOLUME.desc(), 0.0F, 1.0F).setConfigEntryClass(VolumeSliderEntry.class).getDouble();
         orderedKeys.add(ConfigElements.MOB_SOUNDS_VOLUME.key());
         fixedMob = Reference.config.get(ctgyGen, ConfigElements.FIXED_MOB.key(), new String[]{}, ConfigElements.FIXED_MOB.desc(), STRING).setConfigEntryClass(FixedMobEntry.class).getStringList();

@@ -8,6 +8,7 @@ import static net.minecraftforge.common.config.Property.Type.*;
 public enum ConfigElements {
     SHOW_MAIN_MENU_MOBS("showMainMenuMobs", "superbas11.configgui.showMainMenuMobs", "false", BOOLEAN),
     SHOW_ONLY_PLAYER_MODELS("showOnlyPlayerModels", "superbas11.configgui.showOnlyPlayerModels", "false", BOOLEAN),
+    SHOW_MENU_BUTTONS("showMenuButtons", "superbas11.configgui.showMenuButtons", "false", BOOLEAN),
     MOB_SOUNDS_VOLUME("mobSoundVolume", "superbas11.configgui.mobSoundVolume", "0.5", DOUBLE),
     FIXED_MOB("fixedMob", "superbas11.configgui.fixedMob", new String[]{}, STRING),
     BLACKLIST("blacklist", "superbas11.configgui.blacklist", new String[]{}, STRING),

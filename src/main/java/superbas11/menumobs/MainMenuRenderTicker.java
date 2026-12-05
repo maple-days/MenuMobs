@@ -461,10 +461,12 @@ public class MainMenuRenderTicker {
                             sr.getScaledWidth() - distanceToSide - mouseX,
                             ((sr.getScaledHeight() / 2) + (player.height * targetHeight)) - (player.height * targetHeight * (player.getEyeHeight() / player.height)) - mouseY,
                             player);
-                    //Draw buttons
-                    if (!(randMob instanceof EntityOtherPlayerMP))
-                        drawBlacklistButton(mouseX, mouseY);
-                    drawNextButton(mouseX, mouseY);
+                    //Draw buttons（配置可关；打脸日常版默认关掉）
+                    if (MenuMobs.instance.showMenuButtons) {
+                        if (!(randMob instanceof EntityOtherPlayerMP))
+                            drawBlacklistButton(mouseX, mouseY);
+                        drawNextButton(mouseX, mouseY);
+                    }
                 }
             } catch (Throwable e) {
                 LogHelper.severe("Main menu mob rendering encountered a serious error and has been disabled for the remainder of this session.");
@@ -481,7 +483,8 @@ public class MainMenuRenderTicker {
 
     @SubscribeEvent
     public void onMouseClick(GuiScreenEvent.MouseInputEvent.Post event) {
-        if (Mouse.getEventButtonState() && Mouse.getEventButton() == 0 && randMob != null) {
+        if (Mouse.getEventButtonState() && Mouse.getEventButton() == 0 && randMob != null
+                && MenuMobs.instance.showMenuButtons) {
             ScaledResolution sr = new ScaledResolution(mcClient);
             int mouseX = (Mouse.getX() * sr.getScaledWidth()) / mcClient.displayWidth;
             int mouseY = sr.getScaledHeight() - ((Mouse.getY() * sr.getScaledHeight()) / mcClient.displayHeight) - 1;

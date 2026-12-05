@@ -1,18 +1,29 @@
-/.settings/
-/bin/
-/release/
-/build/
-/.gradle/
-/run/
-/.idea/
-/out/
-/libs/
-/mcp/
-.project
+# eclipse
+bin
+*.launch
+.settings
+.metadata
 .classpath
-build.properties.old
-*.iml
-*.iws
+.project
+
+# idea
+out
 *.ipr
-/classes/
-src/main/java/net/
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# kate
+*.kate-swp
+
+# other
+eclipse
+run
+
+# 临时备份的上一个 .git 目录
+.git.bak/
+
