@@ -1,0 +1,26 @@
+#zh_CN.lang 简体中文
+
+# 配置界面
+superbas11.configgui.showMainMenuMobs=显示生物菜单
+superbas11.configgui.showMainMenuMobs.tooltip=主菜单是否渲染玩家与一只随机怪物
+
+superbas11.configgui.showOnlyPlayerModels=只显示玩家模型
+superbas11.configgui.showOnlyPlayerModels.tooltip=开启后不再显示怪物，只显示玩家（会拉取皮肤档案）
+
+superbas11.configgui.showMenuButtons=显示主菜单按钮
+superbas11.configgui.showMenuButtons.tooltip=主菜单左上角那两个调试按钮：「加入黑名单」和「下一只」。默认关闭
+
+superbas11.configgui.allowPlayerModel=允许出现玩家模型
+superbas11.configgui.allowPlayerModel.tooltip=关闭时不再回退到玩家模型，避免拉取皮肤造成的卡顿
+
+superbas11.configgui.mobSoundVolume=怪物叫声音量
+superbas11.configgui.mobSoundVolume.tooltip=主菜单怪物叫声的音量
+
+superbas11.configgui.fixedMob=固定怪物
+superbas11.configgui.fixedMob.tooltip=固定显示某个实体；留空则随机
+
+superbas11.configgui.blacklist=黑名单
+superbas11.configgui.blacklist.tooltip=额外要跳过的实体 ID
+
+superbas11.configgui.allowDebugOutput=输出调试信息
+superbas11.configgui.allowDebugOutput.tooltip=在日志里输出选中的实体
