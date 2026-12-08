@@ -10,3 +10,5 @@ superbas11.configgui.allowDebugOutput=Allow debug output
 superbas11.configgui.allowDebugOutput.tooltip=
 superbas11.configgui.showMenuButtons=Show main menu buttons
 superbas11.configgui.showMenuButtons.tooltip=Draw the blacklist and next-mob buttons in the top-left corner of the main menu
+superbas11.configgui.allowPlayerModel=Allow player models in the rotation
+superbas11.configgui.allowPlayerModel.tooltip=Off by default: switching to a player fetches its skin profile and causes a short freeze

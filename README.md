@@ -48,6 +48,7 @@ Access Transformer 也移到模板约定的位置。
 | `showMainMenuMobs` | `true` | 主菜单是否渲染玩家与怪物 |
 | `showOnlyPlayerModels` | `false` | 只显示玩家，不显示怪物 |
 | **`showMenuButtons`** | **`false`** | **是否显示左上角的调试按钮（本分支新增）** |
+| **`allowPlayerModel`** | **`false`** | **随机轮换里是否允许出现玩家模型（本分支新增）** |
 | `mobSoundVolume` | `0.5` | 怪物叫声音量，0 为静音 |
 | `fixedMob` | 空 | 固定显示某个实体，留空则随机 |
 | `blacklist` | 空 | 额外要跳过的实体 id |

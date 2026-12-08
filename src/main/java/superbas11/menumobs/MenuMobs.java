@@ -40,6 +40,7 @@ public class MenuMobs {
     public MainMenuRenderTicker mainMenuTicker;
     public boolean showOnlyPlayerModels;
     public boolean showMenuButtons;
+    public boolean allowPlayerModel;
     public double mobSoundVolume;
     public String[] fixedMob;
     public Property blacklist;
@@ -68,6 +69,9 @@ public class MenuMobs {
         showMenuButtons = Reference.config.getBoolean(ConfigElements.SHOW_MENU_BUTTONS.key(), ctgyGen, false,
                 ConfigElements.SHOW_MENU_BUTTONS.desc(), ConfigElements.SHOW_MENU_BUTTONS.languageKey());
         orderedKeys.add(ConfigElements.SHOW_MENU_BUTTONS.key());
+        allowPlayerModel = Reference.config.getBoolean(ConfigElements.ALLOW_PLAYER_MODEL.key(), ctgyGen, false,
+                ConfigElements.ALLOW_PLAYER_MODEL.desc(), ConfigElements.ALLOW_PLAYER_MODEL.languageKey());
+        orderedKeys.add(ConfigElements.ALLOW_PLAYER_MODEL.key());
         mobSoundVolume = Reference.config.get(ctgyGen, ConfigElements.MOB_SOUNDS_VOLUME.key(), 0.5f, ConfigElements.MOB_SOUNDS_VOLUME.desc(), 0.0F, 1.0F).setConfigEntryClass(VolumeSliderEntry.class).getDouble();
         orderedKeys.add(ConfigElements.MOB_SOUNDS_VOLUME.key());
         fixedMob = Reference.config.get(ctgyGen, ConfigElements.FIXED_MOB.key(), new String[]{}, ConfigElements.FIXED_MOB.desc(), STRING).setConfigEntryClass(FixedMobEntry.class).getStringList();

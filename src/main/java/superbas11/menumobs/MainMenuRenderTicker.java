@@ -563,7 +563,12 @@ public class MainMenuRenderTicker {
                 } else {
                     Set blacklist = new HashSet(entityBlacklist);
                     blacklist.addAll(Arrays.asList(MenuMobs.instance.blacklist.getStringList()));
-                    randMob = EntityUtils.getRandomLivingEntity(world, blacklist, 4, fallbackPlayerNames);
+                    // 玩家模型要走 fillProfileProperties 拉皮肤，切到玩家那一下会卡。
+                    // 关掉之后把回退名单传 null，并多试几次，免得频繁退化成鸡。
+                    boolean allowPlayer = MenuMobs.instance.allowPlayerModel;
+                    randMob = EntityUtils.getRandomLivingEntity(world, blacklist,
+                            allowPlayer ? 4 : 20,
+                            allowPlayer ? fallbackPlayerNames : null);
                 }
                 if (randMob instanceof EntityPlayer)
                     randMob.getDataManager().set(EntityPlayer.PLAYER_MODEL_FLAG, Byte.valueOf((byte) 127));
